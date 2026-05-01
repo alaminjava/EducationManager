@@ -1,0 +1,63 @@
+[33mcommit 1898675a9a5a4a77857112aa1d6ce67d3637e81e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Al Amin Hossain <alaminhabibul@gmail.com>
+Date:   Fri May 1 16:20:15 2026 -0400
+
+    Initial education manager app
+
+ .env.example                           |    3 [32m+[m
+ .gitignore                             |   26 [32m+[m
+ README.md                              |   16 [32m+[m
+ client/index.html                      |   13 [32m+[m
+ client/passed                          |    4 [32m+[m
+ client/public/favicon.svg              |    1 [32m+[m
+ client/public/icons.svg                |   24 [32m+[m
+ client/src/App.css                     |  321 [32m+++[m
+ client/src/App.jsx                     |   78 [32m+[m
+ client/src/api.js                      |   18 [32m+[m
+ client/src/assets/hero.png             |  Bin [31m0[m -> [32m13057[m bytes
+ client/src/assets/react.svg            |    1 [32m+[m
+ client/src/assets/vite.svg             |    1 [32m+[m
+ client/src/index.css                   |   38 [32m+[m
+ client/src/main.jsx                    |   10 [32m+[m
+ client/src/pages/Dashboard.jsx         |  316 [32m+++[m
+ client/src/pages/Login.jsx             |   70 [32m+[m
+ client/src/pages/Register.jsx          |   94 [32m+[m
+ client/vite.config.js                  |   12 [32m+[m
+ eslint.config.js                       |   31 [32m+[m
+ index.html                             |   13 [32m+[m
+ package-lock.json                      | 3379 [32m++++++++++++++++++++++++++++++++[m
+ package.json                           |   35 [32m+[m
+ public/favicon.svg                     |    1 [32m+[m
+ public/icons.svg                       |   24 [32m+[m
+ server/app.js                          |   21 [32m+[m
+ server/config/db.js                    |   15 [32m+[m
+ server/config/roles.js                 |   10 [32m+[m
+ server/controllers/authController.js   |   80 [32m+[m
+ server/controllers/healthController.js |   12 [32m+[m
+ server/controllers/userController.js   |  131 [32m++[m
+ server/index.js                        |  394 [32m++++[m
+ server/middleware/authMiddleware.js    |   36 [32m+[m
+ server/middleware/errorHandler.js      |   13 [32m+[m
+ server/middleware/notFound.js          |    5 [32m+[m
+ server/models/User.js                  |   35 [32m+[m
+ server/package.json                    |   13 [32m+[m
+ server/routes/authRoutes.js            |   11 [32m+[m
+ server/routes/healthRoutes.js          |    8 [32m+[m
+ server/routes/userRoutes.js            |   19 [32m+[m
+ server/server.js                       |   20 [32m+[m
+ server/utils/password.js               |   20 [32m+[m
+ server/utils/session.js                |   18 [32m+[m
+ server/utils/users.js                  |   18 [32m+[m
+ src/App.css                            |  193 [32m++[m
+ src/App.jsx                            |   78 [32m+[m
+ src/api.js                             |   18 [32m+[m
+ src/assets/hero.png                    |  Bin [31m0[m -> [32m13057[m bytes
+ src/assets/react.svg                   |    1 [32m+[m
+ src/assets/vite.svg                    |    1 [32m+[m
+ src/index.css                          |   38 [32m+[m
+ src/main.jsx                           |   10 [32m+[m
+ src/pages/Dashboard.jsx                |   52 [32m+[m
+ src/pages/Login.jsx                    |   70 [32m+[m
+ src/pages/Register.jsx                 |   94 [32m+[m
+ vite.config.js                         |    7 [32m+[m
+ 56 files changed, 5970 insertions(+)

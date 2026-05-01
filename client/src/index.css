@@ -1,6 +1,6 @@
 :root {
   color: #334155;
-  background: #f8fafc;
+  background: #eef2f7;
   font: 16px/1.5 system-ui, "Segoe UI", Roboto, Arial, sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -35,4 +35,11 @@ h2 {
 
 p {
   margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
 }

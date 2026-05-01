@@ -5,6 +5,7 @@ const ALLOWED_ROLES = [
   "admin",
   "audit",
   "accounts",
+  "accountant",
 ];
 
 module.exports = ALLOWED_ROLES;
